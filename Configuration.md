@@ -8,7 +8,7 @@ To use phantomsocks on the **hosted machine itself**.
 
 ## Set up NAT rule
 
-`iptables -t nat -A OUTPUT -d 6.0.0.0/8 -p tcp -j REDIRECT --to-port 6` (if this do not work, replace `iptables` with `iptables-legacy`)
+`sudo iptables -t nat -A OUTPUT -d 6.0.0.0/8 -p tcp -j REDIRECT --to-port 6` (if this do not work, replace `iptables` with `iptables-legacy`)
 
 ## Execute phantomsocks
 
