@@ -1,5 +1,5 @@
 # Configuration for Linux (Localhost)
-To use phantomsocks on the hosted machine itself.
+To use phantomsocks on the **hosted machine itself**.
 ## Set up systemd-resolve
 
 `sudo systemd-resolve --interface=DesignatedNetworkCard --set-dns=127.0.0.1 --set-domain=Localhostname.local` 
